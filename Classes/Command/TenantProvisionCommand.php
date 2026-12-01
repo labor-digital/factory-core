@@ -438,7 +438,9 @@ final class TenantProvisionCommand extends Command
             'workspace_id' => 0,
         ]);
         $io->writeln("Created tenant admin be_user '{$email}' (groups: " . implode(',', $groupUids) . ").");
-        $io->writeln("  Initial password (rotate immediately): {$initialPassword}");
+        // The random password is never shown: this output reaches the multitenant API
+        // response and the console's pipeline log. The admin sets one via password reset.
+        $io->writeln("  Login via password reset only (the random initial password is not shown).");
     }
 
     private function assertNoDataHandlerErrors(DataHandler $dataHandler, string $context): void
