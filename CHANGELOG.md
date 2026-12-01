@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.17.3](https://bitbucket.org/labor-digital/labor-factory-app/branches/compare/factory-core-v2.17.3%0Dfactory-core-v2.17.2#diff) (2026-12-01)
+
+
+### Bug Fixes
+
+* **factory-core:** tenant provisioning no longer prints the admin's initial password ([aa5e845](https://bitbucket.org/labor-digital/labor-factory-app/commits/aa5e8453019baeda93fd005370d25ad340bc4530))
+
+
+
 ## [2.17.2](https://bitbucket.org/labor-digital/labor-factory-app/branches/compare/factory-core-v2.17.2%0Dfactory-core-v2.17.1#diff) (2026-11-24)
 
 
