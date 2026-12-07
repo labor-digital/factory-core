@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+# [2.18.0](https://bitbucket.org/labor-digital/labor-factory-app/branches/compare/factory-core-v2.18.0%0Dfactory-core-v2.17.3#diff) (2026-12-07)
+
+
+### Features
+
+* **factory-core:** optional reply_to_field on the Form block (DL [#098](https://bitbucket.org/labor-digital/labor-factory-app/issues/098)) ([82a0c58](https://bitbucket.org/labor-digital/labor-factory-app/commits/82a0c58de3d3e9836da6fa8e1d239c9d207bf6ce))
+
+
+
 ## [2.17.3](https://bitbucket.org/labor-digital/labor-factory-app/branches/compare/factory-core-v2.17.3%0Dfactory-core-v2.17.2#diff) (2026-12-01)
 
 
