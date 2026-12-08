@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+# [2.20.0](https://bitbucket.org/labor-digital/labor-factory-app/branches/compare/factory-core-v2.20.0%0Dfactory-core-v2.19.0#diff) (2026-12-08)
+
+
+### Features
+
+* **contract:** components declare the spacing and width they offer (DL [#100](https://bitbucket.org/labor-digital/labor-factory-app/issues/100)) ([4925e91](https://bitbucket.org/labor-digital/labor-factory-app/commits/4925e91eb1fe1b4fc29b09c4aac5bd66c20260c0))
+
+
+
 # [2.19.0](https://bitbucket.org/labor-digital/labor-factory-app/branches/compare/factory-core-v2.19.0%0Dfactory-core-v2.18.0#diff) (2026-12-08)
 
 
