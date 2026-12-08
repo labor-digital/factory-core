@@ -1,0 +1,53 @@
+name: factory/search
+title: Search
+description: The search element of the site search page (DL #099). CMS-free sites only; fixed on the search page, editors set its options and place blocks around it.
+group: factory
+icon: content-special-indexed_search
+fields:
+  - identifier: variant
+    type: Select
+    renderType: selectSingle
+    label: Layout
+    items:
+      - { label: Compact · title and tags on one line, value: compact }
+      - { label: Normal · title and snippet with a small picture, value: normal }
+      - { label: Extended · large picture and a longer snippet, value: extended }
+    default: normal
+
+  - identifier: per_page
+    type: Select
+    renderType: selectSingle
+    label: Results per load
+    items:
+      - { label: '5', value: '5' }
+      - { label: '10', value: '10' }
+      - { label: '15', value: '15' }
+      - { label: '20', value: '20' }
+      - { label: '25', value: '25' }
+      - { label: '30', value: '30' }
+    default: '10'
+
+  - identifier: show_image
+    type: Checkbox
+    label: Show picture
+    default: 1
+
+  - identifier: include
+    type: Text
+    label: Searched content
+    description: Comma-separated content types (page and the site's record types). Empty = everything.
+
+  - identifier: show_category
+    type: Checkbox
+    label: Show category
+    default: 1
+
+  - identifier: show_author
+    type: Checkbox
+    label: Show author
+    default: 0
+
+  - identifier: show_date
+    type: Checkbox
+    label: Show date
+    default: 1

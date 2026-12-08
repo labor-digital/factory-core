@@ -1,0 +1,7 @@
+variant: normal
+per_page: '10'
+show_image: 1
+include: ''
+show_category: 1
+show_author: 0
+show_date: 1

@@ -1,0 +1,47 @@
+{
+	"$schema": "../../../../../contract/schema/component-manifest.schema.json",
+	"name": "Search",
+	"type": "content-element",
+	"version": "1.0.0",
+	"min_core_version": "2.0.0",
+	"modes": ["supabase"],
+	"fixed": true,
+	"editor_options": ["variant", "per_page", "show_image", "include", "show_category", "show_author", "show_date"],
+	"description": "The search element of the site's search page (DL #099): a search field and the results for ?q=, with typo tolerance, records marked by their type. Exists only on the search page an operator creates by switching search on.",
+	"when_to_use": "Never added by hand: the search page carries exactly one, and it cannot be removed, copied or added elsewhere — only moved, so blocks can sit above or below it. Change its look through its options (layout, picture, results per load, searched content, category/author/date).",
+	"capabilities": [
+		"search field with the query from ?q=, results loaded in the browser",
+		"layouts: compact, normal, extended",
+		"5–30 results per load, 'Mehr anzeigen' for the next",
+		"searched content: pages and/or each record type (also applies to the header popup)",
+		"picture, category, author and date shown or hidden (also in the header popup)",
+		"typo correction ('Ergebnisse für „Neubau“')"
+	],
+	"variants": [
+		{
+			"value": "compact",
+			"description": "One line per result: title and tags. For long lists."
+		},
+		{
+			"value": "normal",
+			"description": "Title, snippet and tags, a small picture beside it. Default."
+		},
+		{
+			"value": "extended",
+			"description": "A large picture, a longer snippet and a meta row with category, author and date."
+		}
+	],
+	"atoms": [],
+	"breakpoints": {
+		"mobile": "Pictures shrink (normal) or go full width above the text (extended); the field and button stack.",
+		"desktop": "Content width; the field and the search button on one line."
+	},
+	"ai": {
+		"prompt_summary": "Search: the fixed search element of the search page. Settings: variant (compact|normal|extended), per_page ('5'|'10'|'15'|'20'|'25'|'30'), show_image, show_category, show_author, show_date (0|1), include (comma-separated 'page' and record types, empty = everything). No text fields. Cannot be added, removed or duplicated — change it with update_field on its settings.",
+		"content_guidelines": "Keep the defaults unless the editor asks. Limit `include` only when the page is meant to search one kind of content (e.g. only news).",
+		"field_hints": {
+			"include": "Comma-separated: page, news, event … Empty searches everything.",
+			"per_page": "How many results show at once and per 'Mehr anzeigen'."
+		}
+	}
+}
