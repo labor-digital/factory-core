@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+# [2.19.0](https://bitbucket.org/labor-digital/labor-factory-app/branches/compare/factory-core-v2.19.0%0Dfactory-core-v2.18.0#diff) (2026-12-08)
+
+
+### Features
+
+* **search:** site search for CMS-free sites (DL [#099](https://bitbucket.org/labor-digital/labor-factory-app/issues/099)) ([7c4c478](https://bitbucket.org/labor-digital/labor-factory-app/commits/7c4c4786d1af5cdd26855e3647b8be401287a4d6))
+
+
+
 # [2.18.0](https://bitbucket.org/labor-digital/labor-factory-app/branches/compare/factory-core-v2.18.0%0Dfactory-core-v2.17.3#diff) (2026-12-07)
 
 
